@@ -19,6 +19,8 @@ notebooks · notes · search · templates · attachment hashes · engagement log
 
 ---
 
+> ⚠️ **AUTHORISED USE ONLY** — Use only on systems you own or have explicit written permission to test. Unauthorised use is illegal.
+
 > ⚠️ **ONotes is a software notebook, not a hardware security module.** Keys live
 > in process memory while a notebook is open; a compromised host (keylogger,
 > memory dump, root attacker) defeats any software encryption. Use full-disk
@@ -57,6 +59,13 @@ software crypto can and cannot protect.
 - **Encryption at rest** — AES-256-CBC+HMAC (PyCryptodome) or stdlib HMAC-CTR
 - Password **lock**, **auto-lock**, **re-key**, secret scan
 - Interactive menu TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
+- Optional (`pip install .[aes]`): `pycryptodome`
 
 ## 📥 Install
 
