@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ONotes
+GenericName=Encrypted Operator Notebook
+Comment=Encrypted operator notebook — notebooks, notes, search, templates, attachment hashes, engagement log, redaction & export; AES-256 or stdlib HMAC-CTR
+Exec=x-terminal-emulator -e bash -c "ONotes; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OUtility;
+Keywords=ONotes;owlsec;notes;encrypted;notebook;pentest;engagement;redact;
+StartupNotify=true

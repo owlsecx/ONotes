@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ONotes encrypted notebooks / exports (never commit)
+/ONotes/
+notebooks/
+*.onb
+*.export
+
+# compiled binary
+ONotes
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
