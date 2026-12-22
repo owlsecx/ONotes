@@ -8,7 +8,7 @@ version = "1.0"
 description = "Encrypted operator notebook — notebooks and notes with search and templates, attachment metadata (hash + path, binaries never embedded), an engagement log, redaction for safe-to-share exports, and export; notebooks are encrypted at rest (AES-256-CBC via PyCryptodome when present, otherwise a stdlib HMAC-CTR fallback) with password locking, auto-lock and re-key"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["notes", "encrypted", "notebook", "pentest", "engagement", "redaction", "owlsec"]
 classifiers = [
