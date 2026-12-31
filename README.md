@@ -4,27 +4,28 @@
 notebooks · notes · search · templates · attachment hashes · engagement log · redact · lock · re-key</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Linux-0a0a0a?style=flat-square&labelColor=b30000" alt="Platform Linux"/>
-  <img src="https://img.shields.io/badge/Category-OUtility-0a0a0a?style=flat-square&labelColor=b30000" alt="Category OUtility"/>
-  <img src="https://img.shields.io/badge/License-GPL--3.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-3.0-only"/>
-  <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
+  <img src="https://img.shields.io/badge/Platform-Linux-0a0a0a?style=flat-square&labelColor=b30000"/>
+  <img src="https://img.shields.io/badge/Category-OUtility-0a0a0a?style=flat-square&labelColor=b30000"/>
+  <img src="https://img.shields.io/badge/License-GPL--3.0--only-0a0a0a?style=flat-square&labelColor=b30000"/>
+  <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000"/>
   <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000" alt="OwlSec Toolkit"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/ONotes/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
+  <a href="https://github.com/owlsecx/ONotes/releases/tag/v2.0.0"><b>⬇️ Download v2.0.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY** — Use only on systems you own or have explicit written permission to test. Unauthorised use is illegal.
-
 > ⚠️ **ONotes is a software notebook, not a hardware security module.** Keys live
 > in process memory while a notebook is open; a compromised host (keylogger,
 > memory dump, root attacker) defeats any software encryption. Use full-disk
 > encryption and treat exported plaintext as sensitive.
+
+> ⚠️ **AUTHORISED USE ONLY** — Use only on systems and data you own or have
+> explicit written permission to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -62,10 +63,9 @@ software crypto can and cannot protect.
 
 ## ⚙️ Requirements
 
-- **Linux**
-- Prebuilt binary: nothing else needed
-- From source: Python 3.8+, standard library only
-- Optional (`pip install .[aes]`): `pycryptodome`
+- **OS:** Linux (Debian / Owl OS / Ubuntu / Kali / Arch)
+- **Python:** 3.8+
+- **Optional / third-party Python packages:** `Crypto`
 
 ## 📥 Install
 
@@ -101,18 +101,26 @@ the module files (`module_notebooks`, `module_notes`, `module_search`,
 `module_export`, `module_lock`, `module_import`, `module_settings_about`),
 `main_menu`, `cli_non_interactive_mode` and `entry_point`.
 
+---
+
 ## 🤝 Feedback and security
 
 Report suspected vulnerabilities privately to **team@owlsec.org**. See the [security policy](https://github.com/owlsecx/owl-os/blob/main/SECURITY.md).
 
-For non-security bugs and suggestions, [open an issue](https://github.com/owlsecx/ONotes/issues).
+For non-security bugs and suggestions, [open an issue](https://github.com/owlsecx/ONotes/issues). Pull requests are welcome.
 
-See [TRUST.md](https://github.com/owlsecx/owl-os/blob/main/TRUST.md) for release verification and licensing information.
+---
 
 ## 📦 Part of OwlSec Toolkit
 
 This tool is part of the [OwlSec collection](https://github.com/owlsecx/owl-os#tools) of 313 open-source tools. [Owl OS 1.0 Security Core](https://owlsec.org) includes 275+ original tools and 100+ industry-standard tools.
 
+🔗 [owlsec.org](https://owlsec.org)
+
+---
+
 ## ©️ License
 
-© 2026 Khaled.s.Haddad / Owlsec LLC — [GNU General Public License v3.0 only](LICENSE) (SPDX: `GPL-3.0-only`).
+© 2026 Khaled.s.Haddad / Owlsec LLC
+
+Released under the [GNU General Public License v3.0 only](LICENSE) (SPDX: `GPL-3.0-only`).

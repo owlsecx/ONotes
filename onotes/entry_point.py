@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .interrupt import single_interrupt
 from pathlib import Path
 import os
 import sys
@@ -29,6 +30,7 @@ def _safe_excepthook(exc_type, exc, tb) -> None:  # type: ignore[no-untyped-def]
                 "successful encrypt.", C.DIM), file=sys.stderr)
 
 def main() -> None:
+    single_interrupt()
     sys.excepthook = _safe_excepthook
     if len(sys.argv) > 1:
         try:
